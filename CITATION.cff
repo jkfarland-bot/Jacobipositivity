@@ -9,6 +9,7 @@ version: v1.0.0
 date-released: 2026-12-03
 license: Apache-2.0
 repository-code: "https://github.com/jkfarland-bot/Jacobipositivity"
+doi: "10.5281/zenodo.24802787"
 keywords:
   - quadratic residues
   - Legendre symbol

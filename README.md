@@ -4,6 +4,9 @@ Lean 4 / Mathlib formalization accompanying J. S. Farland, *Jacobi's positivity 
 obstruction, with a review of a recent claim* (preprint, Zenodo, 2026,
 [doi:10.5281/zenodo.24803800](https://doi.org/10.5281/zenodo.24803800)).
 
+Software DOI (all versions): [10.5281/zenodo.24802787](https://doi.org/10.5281/zenodo.24802787); v1.0.0:
+[10.5281/zenodo.24802788](https://doi.org/10.5281/zenodo.24802788).
+
 For a prime `p ≡ 3 (mod 4)`, Jacobi's sum `∑_{0<x<p/2} (x/p)` is positive by Dirichlet's class number formula, and an
 elementary proof has long been asked for (Guy, *Unsolved Problems in Number Theory*, F5). The note isolates the relations
 that a proof through the maps `x ↦ -x`, `x ↦ 2x`, `x ↦ (p - x)/2` can use (*admissible* functions: values `±1` off `0`,
