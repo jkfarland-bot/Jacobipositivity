@@ -1,7 +1,8 @@
 # JacobiPositivity
 
 Lean 4 / Mathlib formalization accompanying J. S. Farland, *Jacobi's positivity and proofs by local relations: an
-obstruction, with a review of a recent claim* (preprint, Zenodo, 2026).
+obstruction, with a review of a recent claim* (preprint, Zenodo, 2026,
+[doi:10.5281/zenodo.24803800](https://doi.org/10.5281/zenodo.24803800)).
 
 For a prime `p ≡ 3 (mod 4)`, Jacobi's sum `∑_{0<x<p/2} (x/p)` is positive by Dirichlet's class number formula, and an
 elementary proof has long been asked for (Guy, *Unsolved Problems in Number Theory*, F5). The note isolates the relations
