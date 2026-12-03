@@ -1,0 +1,6 @@
+produced with multiplicity: 21 distinct: 16 true #QR: 18
+1 ['fixed', 'n=8 4r-p']
+17 ['fixed', 'n=8 itself']
+25 ['fixed', 'n=8 (p-r)/2']
+26 ['n=6 2r', 'n=7 (p-r)/2']
+15 ['n=6 p-4r', 'n=7 itself']

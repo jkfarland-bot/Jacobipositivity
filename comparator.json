@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "JacobiPositivity.leg_admissible",
+    "JacobiPositivity.equivariant",
+    "JacobiPositivity.twist_admissible",
+    "JacobiPositivity.leg_natCast",
+    "JacobiPositivity.leg_two_43",
+    "JacobiPositivity.halfSum_leg_43",
+    "JacobiPositivity.obstruction_43",
+    "JacobiPositivity.zhang_case1_67",
+    "JacobiPositivity.zhang_case1_163",
+    "JacobiPositivity.zhang_case2_31"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

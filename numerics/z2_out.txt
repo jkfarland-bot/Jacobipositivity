@@ -1,0 +1,4 @@
+Case 1 (p=8k+3): primes where Zhang's claimed count exceeds the true number of QRs
+2 [(67, 8, 19, 18), (163, 20, 43, 42)]
+Case 2 (p=8k+7): extra residue 2(8h+7) coincides with the pair representative 4k-2n'+2
+106 [(31, 3, 0, 7, 14), (47, 5, 0, 7, 14), (71, 8, 1, 15, 30), (103, 12, 1, 15, 30), (127, 15, 3, 31, 62), (151, 18, 3, 31, 62), (167, 20, 3, 31, 62), (191, 23, 4, 39, 78)]

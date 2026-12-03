@@ -1,0 +1,5 @@
+coset [1, 2, 4, 8, 11, 16] ... half-sum of chi: 3 sign used: 1
+coset [3, 5, 6, 10, 12, 19] ... half-sum of chi: -3 sign used: 1
+coset [7, 9, 13, 14, 15, 17] ... half-sum of chi: 3 sign used: -1
+chi half-sum 3   f half-sum -3
+f negative on: [2, 3, 5, 8, 9, 12, 13, 14, 15, 17, 19, 20]

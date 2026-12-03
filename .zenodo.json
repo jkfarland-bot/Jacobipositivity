@@ -1,0 +1,34 @@
+{
+  "title": "JacobiPositivity: a Lean 4 formalization of an obstruction to proofs of Jacobi's positivity by local relations",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Farland, Joseph S.",
+      "orcid": "0009-0007-6809-804X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2506.02434",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://github.com/jkfarland-bot/Jacobipositivity",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "quadratic residues",
+    "Legendre symbol",
+    "Jacobi's sum",
+    "formal verification"
+  ],
+  "description": "Lean 4 / Mathlib formalization accompanying the note 'Jacobi's positivity and proofs by local relations: an obstruction, with a review of a recent claim'. For a prime p = 3 (mod 4) the half sum of the Legendre symbol is positive by Dirichlet's class number formula. The formalization proves that the Legendre symbol, and its product with any sign constant on the orbits of x -> -x and x -> 2x, satisfy the relations used by proofs through these maps (admissible functions), that every admissible function is such a product, and that at p = 43 an admissible function has half sum -3 while Jacobi's sum is 3. It also certifies two counting errors in the preprint arXiv:2506.02434v7: the bound of its Case 1 exceeds the true number of quadratic residues at p = 67 and p = 163, and its Case 2 counts the residue 14 twice at p = 31. Statements are checked against the proofs by Lean's comparator and replayed in the Lean, nanoda and con-ron kernels. No sorry, no native_decide; standard axioms only.",
+  "notes": "AI assistance: the Lean code and the Python scripts in the folder numerics were drafted and repaired by Claude (Anthropic), an AI model, and compiled locally with lake. Every proof is checked by the Lean kernel, and Lean's comparator checks the statements against the proofs. The author, Joseph S. Farland, chose the scope, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization."
+}
